@@ -1,0 +1,17 @@
+# Place a copy as data.yaml beside the images and labels directories.
+train: images/train
+val: images/val
+test: images/test
+nc: 8
+names:
+  0: cross_jump
+  1: jumping_jack
+  2: alternating_feet_jump
+  3: side_step
+  4: feet_together_jump
+  5: feet_together_side_jump
+  6: hook_step_jump
+  7: lunge_jump
+kpt_shape:
+- 17
+- 3
